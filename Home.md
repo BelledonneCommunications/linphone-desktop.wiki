@@ -1,1 +1,1 @@
-Welcome to the linphone-desktop wiki!
+Here you can find the official Linphone Wiki: https://wiki.linphone.org/xwiki/wiki/public/view/Linphone/
